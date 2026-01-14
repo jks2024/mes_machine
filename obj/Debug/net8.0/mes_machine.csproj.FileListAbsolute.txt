@@ -1,0 +1,14 @@
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/bin/Debug/net8.0/mes_machine
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/bin/Debug/net8.0/mes_machine.deps.json
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/bin/Debug/net8.0/mes_machine.runtimeconfig.json
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/bin/Debug/net8.0/mes_machine.dll
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/bin/Debug/net8.0/mes_machine.pdb
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/mes_machine.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/mes_machine.AssemblyInfoInputs.cache
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/mes_machine.AssemblyInfo.cs
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/mes_machine.csproj.CoreCompileInputs.cache
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/mes_machine.dll
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/refint/mes_machine.dll
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/mes_machine.pdb
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/mes_machine.genruntimeconfig.cache
+/Users/kyungsoojeong/Dev/mes_total/mes_machine/obj/Debug/net8.0/ref/mes_machine.dll
